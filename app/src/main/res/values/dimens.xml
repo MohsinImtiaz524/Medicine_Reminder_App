@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Screen and section spacing -->
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="space_xsmall">4dp</dimen>
+    <dimen name="space_small">8dp</dimen>
+    <dimen name="space_medium">12dp</dimen>
+    <dimen name="space_large">16dp</dimen>
+    <dimen name="space_xlarge">24dp</dimen>
+
+    <!-- Cards -->
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="card_padding">12dp</dimen>
+    <dimen name="border_width">1dp</dimen>
+
+    <!-- Inputs and buttons -->
+    <dimen name="control_radius">12dp</dimen>
+    <dimen name="input_height">48dp</dimen>
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="touch_target">48dp</dimen>
+
+    <!-- Icons -->
+    <dimen name="icon_small">18dp</dimen>
+    <dimen name="icon_medium">24dp</dimen>
+    <dimen name="icon_large">28dp</dimen>
+    <dimen name="icon_container">44dp</dimen>
+
+    <!-- Typography -->
+    <dimen name="text_heading">24sp</dimen>
+    <dimen name="text_section">16sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_secondary">12sp</dimen>
+    <dimen name="text_button">14sp</dimen>
+
+    <!-- Bottom navigation -->
+    <dimen name="bottom_nav_height">72dp</dimen>
+    <dimen name="nav_icon_size">24dp</dimen>
+    <dimen name="nav_text_size">11sp</dimen>
+    <dimen name="nav_indicator_size">4dp</dimen>
+
+</resources>

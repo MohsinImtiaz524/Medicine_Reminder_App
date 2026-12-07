@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main application theme -->
+    <style name="Base.Theme.Medicine_Reminder_App"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Application colours -->
+        <item name="colorPrimary">@color/primary_teal</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/dark_teal</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <item name="colorSurfaceVariant">@color/nav_selected_surface</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+
+        <!-- Typography -->
+        <item name="android:fontFamily">sans-serif</item>
+
+        <!-- Application background -->
+        <item name="android:windowBackground">@color/app_background</item>
+
+        <!-- System bars -->
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/app_background</item>
+
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+
+    </style>
+
+    <!-- Main theme reference -->
+    <style name="Theme.Medicine_Reminder_App"
+        parent="Base.Theme.Medicine_Reminder_App" />
+
+    <!-- Existing alarm theme -->
+    <style name="Theme.Medicine.Alarm"
+        parent="Theme.Material3.Light.NoActionBar">
+
+        <item name="colorPrimary">@color/primary_teal</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/app_background</item>
+        <item name="android:navigationBarColor">@color/app_background</item>
+
+    </style>
+
+    <!-- Page heading -->
+    <style name="TextAppearance.Medicine.ScreenTitle"
+        parent="TextAppearance.Material3.HeadlineSmall">
+
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_heading</item>
+        <item name="android:textStyle">bold</item>
+
+    </style>
+
+    <!-- Section heading -->
+    <style name="TextAppearance.Medicine.SectionTitle"
+        parent="TextAppearance.Material3.TitleMedium">
+
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_section</item>
+        <item name="android:textStyle">bold</item>
+
+    </style>
+
+    <!-- Body text -->
+    <style name="TextAppearance.Medicine.Body"
+        parent="TextAppearance.Material3.BodyMedium">
+
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_body</item>
+
+    </style>
+
+    <!-- Secondary text -->
+    <style name="TextAppearance.Medicine.Secondary"
+        parent="TextAppearance.Material3.BodySmall">
+
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">@dimen/text_secondary</item>
+
+    </style>
+
+</resources>

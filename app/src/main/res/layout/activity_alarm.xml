@@ -1,0 +1,174 @@
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_background"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="@dimen/space_xlarge">
+
+        <!-- ALARM ICON -->
+        <ImageView
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:background="@drawable/bg_alarm_icon"
+            android:padding="24dp"
+            android:src="@drawable/ic_alarm_ui"
+            android:scaleType="fitCenter"
+            android:importantForAccessibility="no" />
+
+        <!-- ALARM HEADING -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xlarge"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.Medicine.ScreenTitle"
+            android:text="@string/medicine_alarm" />
+
+        <!-- ALARM SUBTITLE -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_small"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.Medicine.Body"
+            android:textColor="@color/text_secondary"
+            android:text="@string/alarm_screen_subtitle" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xlarge"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="@dimen/space_xlarge">
+
+            <ImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/ic_pill_ui"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/alarmMedicineName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_medium"
+                android:gravity="center"
+                android:textColor="@color/text_primary"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                tools:text="Vitamin D" />
+
+            <TextView
+                android:id="@+id/alarmDosage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_small"
+                android:gravity="center"
+                android:lineSpacingExtra="4dp"
+                android:textColor="@color/text_secondary"
+                android:textSize="16sp"
+                tools:text="1 tablet" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="@dimen/space_large"
+                android:layout_marginBottom="@dimen/space_large"
+                android:background="@color/border" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <ImageView
+                    android:layout_width="@dimen/icon_small"
+                    android:layout_height="@dimen/icon_small"
+                    android:src="@drawable/ic_clock_ui"
+                    android:importantForAccessibility="no" />
+
+                <TextView
+                    android:id="@+id/alarmScheduledTime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/space_small"
+                    android:gravity="center"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="@dimen/text_body"
+                    tools:text="Scheduled for 10:00 PM" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonAlarmTaken"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:layout_marginTop="@dimen/space_xlarge"
+            android:background="@drawable/bg_primary_button"
+            android:backgroundTint="@color/primary_button"
+            app:backgroundTint="@color/primary_button"
+            android:elevation="0dp"
+            android:stateListAnimator="@null"
+            android:drawableStart="@drawable/ic_confirmed_ui"
+            android:drawableTint="@color/white"
+            android:drawablePadding="@dimen/space_small"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="@string/mark_as_taken"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonAlarmSnooze"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:layout_marginTop="@dimen/space_medium"
+            android:background="@drawable/bg_settings_soft"
+            android:backgroundTint="@null"
+            app:backgroundTint="@null"
+            android:elevation="0dp"
+            android:stateListAnimator="@null"
+            android:drawableStart="@drawable/ic_clock_ui"
+            android:drawableTint="@color/dark_teal"
+            android:drawablePadding="@dimen/space_small"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="@string/snooze_five_minutes"
+            android:textAllCaps="false"
+            android:textColor="@color/dark_teal"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xlarge"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.Medicine.Secondary"
+            android:lineSpacingExtra="3dp"
+            android:text="@string/alarm_best_effort_note" />
+
+    </LinearLayout>
+
+</ScrollView>

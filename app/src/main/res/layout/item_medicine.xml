@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_medium"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="@dimen/card_padding">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="@dimen/icon_container"
+            android:layout_height="@dimen/icon_container"
+            android:background="@drawable/bg_nav_selected"
+            android:src="@drawable/ic_pill_ui"
+            android:padding="10dp"
+            android:scaleType="centerInside"
+            android:importantForAccessibility="no" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="@dimen/space_medium">
+
+            <TextView
+                android:id="@+id/medicineName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Medicine.SectionTitle"
+                tools:text="Medicine schedule" />
+
+            <TextView
+                android:id="@+id/medicineDosage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textAppearance="@style/TextAppearance.Medicine.Secondary"
+                tools:text="2 medicines" />
+
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/buttonMedicineMenu"
+            android:layout_width="@dimen/touch_target"
+            android:layout_height="@dimen/touch_target"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_more_ui"
+            android:padding="12dp"
+            android:scaleType="centerInside"
+            android:contentDescription="@string/medicine_card_menu" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/medicineMembersSection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="@dimen/space_medium"
+            android:layout_marginBottom="@dimen/space_small"
+            android:background="@color/border" />
+
+        <LinearLayout
+            android:id="@+id/medicineMembersContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/space_medium"
+        android:layout_marginBottom="@dimen/space_medium"
+        android:background="@color/border" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_clock_ui"
+            android:importantForAccessibility="no" />
+
+        <TextView
+            android:id="@+id/medicineTimes"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/space_small"
+            android:textAppearance="@style/TextAppearance.Medicine.Body"
+            android:textStyle="bold"
+            tools:text="6:28 PM" />
+
+        <TextView
+            android:id="@+id/medicineFrequency"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_small"
+            android:background="@drawable/bg_nav_selected"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:textColor="@color/dark_teal"
+            android:textSize="@dimen/text_secondary"
+            tools:text="Daily" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/medicineSchedule"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_small"
+        android:textAppearance="@style/TextAppearance.Medicine.Secondary"
+        tools:text="3 Dec 2026 to 13 Dec 2026" />
+
+</LinearLayout>

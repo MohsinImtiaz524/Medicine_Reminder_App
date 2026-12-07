@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary colours -->
+    <color name="primary_teal">#0D9188</color>
+    <color name="dark_teal">#115E59</color>
+    <color name="primary_button">#087C75</color>
+
+    <!-- Background and surfaces -->
+    <color name="app_background">#F6F8F9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="nav_selected_surface">#E1F3EF</color>
+    <color name="border">#E2E8F0</color>
+
+    <!-- Text colours -->
+    <color name="text_primary">#172B36</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Status colours -->
+    <color name="success">#16A34A</color>
+    <color name="warning">#D97706</color>
+    <color name="error">#DC2626</color>
+
+    <!-- General colours -->
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/bottomNavigation" android:layout_width="match_parent" android:layout_height="@dimen/bottom_nav_height" android:background="@drawable/bg_nav_bar" android:gravity="center" android:orientation="horizontal" android:paddingHorizontal="12dp" android:paddingTop="6dp" android:paddingBottom="4dp">
+    <LinearLayout android:id="@+id/navHome" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:clickable="true" android:focusable="true" android:gravity="center" android:orientation="vertical" android:foreground="?attr/selectableItemBackgroundBorderless">
+        <LinearLayout android:id="@+id/navHomeSurface" android:layout_width="56dp" android:layout_height="48dp" android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/navHomeIcon" android:layout_width="24dp" android:layout_height="24dp" android:contentDescription="@string/home" android:src="@drawable/ic_home"/>
+            <TextView android:id="@+id/navHomeLabel" style="@style/TextAppearance.Medicine.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/home" android:textSize="12sp"/>
+        </LinearLayout>
+        <View android:id="@+id/navHomeDot" android:layout_width="5dp" android:layout_height="5dp" android:layout_marginTop="3dp" android:background="@drawable/bg_dot" android:visibility="invisible"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/navAdd" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:clickable="true" android:focusable="true" android:gravity="center" android:orientation="vertical" android:foreground="?attr/selectableItemBackgroundBorderless">
+        <LinearLayout android:id="@+id/navAddSurface" android:layout_width="56dp" android:layout_height="48dp" android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/navAddIcon" android:layout_width="24dp" android:layout_height="24dp" android:contentDescription="@string/add" android:src="@drawable/ic_add"/>
+            <TextView android:id="@+id/navAddLabel" style="@style/TextAppearance.Medicine.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add" android:textSize="12sp"/>
+        </LinearLayout>
+        <View android:id="@+id/navAddDot" android:layout_width="5dp" android:layout_height="5dp" android:layout_marginTop="3dp" android:background="@drawable/bg_dot" android:visibility="invisible"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/navHistory" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:clickable="true" android:focusable="true" android:gravity="center" android:orientation="vertical" android:foreground="?attr/selectableItemBackgroundBorderless">
+        <LinearLayout android:id="@+id/navHistorySurface" android:layout_width="56dp" android:layout_height="48dp" android:gravity="center" android:orientation="vertical">
+            <ImageView android:id="@+id/navHistoryIcon" android:layout_width="24dp" android:layout_height="24dp" android:contentDescription="@string/history" android:src="@drawable/ic_history"/>
+            <TextView android:id="@+id/navHistoryLabel" style="@style/TextAppearance.Medicine.Secondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/history" android:textSize="12sp"/>
+        </LinearLayout>
+        <View android:id="@+id/navHistoryDot" android:layout_width="5dp" android:layout_height="5dp" android:layout_marginTop="3dp" android:background="@drawable/bg_dot" android:visibility="invisible"/>
+    </LinearLayout>
+</LinearLayout>

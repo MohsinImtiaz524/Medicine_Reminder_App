@@ -1,0 +1,102 @@
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_medium"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="@dimen/card_padding">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:layout_width="@dimen/icon_container"
+            android:layout_height="@dimen/icon_container"
+            android:background="@drawable/bg_nav_selected"
+            android:padding="10dp"
+            android:src="@drawable/ic_pill_ui"
+            android:importantForAccessibility="no" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/space_medium"
+            android:layout_marginEnd="@dimen/space_small"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/historyMedicineName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Medicine.SectionTitle"
+                tools:text="Vitamin D" />
+
+            <TextView
+                android:id="@+id/historyDosage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xsmall"
+                android:textAppearance="@style/TextAppearance.Medicine.Secondary"
+                tools:text="1 tablet" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/historyStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="28dp"
+            android:gravity="center"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:textSize="@dimen/text_secondary"
+            android:textStyle="bold"
+            tools:text="Taken"
+            tools:textColor="@color/success"
+            tools:background="@drawable/bg_status_success" />
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="@dimen/space_medium"
+        android:layout_marginBottom="@dimen/space_medium"
+        android:background="@color/border" />
+
+    <TextView
+        android:id="@+id/historyScheduledTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawableStart="@drawable/ic_clock_ui"
+        android:drawableTint="@color/text_secondary"
+        android:drawablePadding="@dimen/space_small"
+        android:gravity="center_vertical"
+        android:textAppearance="@style/TextAppearance.Medicine.Secondary"
+        tools:text="Scheduled at: 08:00 AM" />
+
+    <TextView
+        android:id="@+id/historyConfirmedTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_small"
+        android:drawableStart="@drawable/ic_confirmed_ui"
+        android:drawablePadding="@dimen/space_small"
+        android:gravity="center_vertical"
+        android:textAppearance="@style/TextAppearance.Medicine.Secondary"
+        android:textColor="@color/success"
+        android:visibility="gone"
+        tools:visibility="visible"
+        tools:text="Confirmed at: 08:02 AM" />
+
+</LinearLayout>
